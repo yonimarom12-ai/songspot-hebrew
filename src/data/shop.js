@@ -68,8 +68,16 @@ export const SHOP_BACKGROUNDS = [
 export const SHOP_THEMES = [
   {
     id: "default",
-    name: "קלאסי ספוטיפיי",
-    desc: "שחור עדין + ירוק ספוטיפיי ואור במה רגוע",
+    name: "אולפן לילה",
+    desc: "דיו חמים, נורת שידור ענברית",
+    previewBg: "linear-gradient(135deg,#121110 0%,#22201d 62%,#f0a43a 100%)",
+    accent: "#f0a43a",
+    price: 0
+  },
+  {
+    id: "spotify",
+    name: "ירוק קלאסי",
+    desc: "שחור עדין וירוק, ערכת הבית הקודמת",
     previewBg: "linear-gradient(135deg,#070b09 0%,#121212 58%,#1db954 100%)",
     accent: "#1ed760",
     price: 0

@@ -1,4 +1,4 @@
-import { state } from "../state.js?v=20261124j";
+import { state } from "../state.js?v=20261124l";
 
 // גישה בטוחה ל-localStorage (מונעת קריסה במצב גלישה פרטית או WebViews במובייל)
 export function safeStorageGet(key) {

@@ -1,8 +1,8 @@
-import { PLAY_SVG, PAUSE_SVG } from "../dom.js?v=20261124j";
-import { state } from "../state.js?v=20261124j";
-import { fetchItunesData } from "../services/itunes.js?v=20261124j";
-import { saveUserStats } from "../services/storage.js?v=20261124j";
-import { stopAudioVisuals } from "./audio.js?v=20261124j";
+import { PLAY_SVG, PAUSE_SVG } from "../dom.js?v=20261124l";
+import { state } from "../state.js?v=20261124l";
+import { fetchItunesData } from "../services/itunes.js?v=20261124l";
+import { saveUserStats } from "../services/storage.js?v=20261124l";
+import { stopAudioVisuals } from "./audio.js?v=20261124l";
 
 let galleryPlaySeq = 0;
 

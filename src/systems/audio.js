@@ -1,6 +1,6 @@
-import { DURATIONS, STAGE_STOPS_PCT, START_OFFSET } from "../data/config.js?v=20261124j";
-import { dom, PLAY_SVG, PAUSE_SVG } from "../dom.js?v=20261124j";
-import { state } from "../state.js?v=20261124j";
+import { DURATIONS, STAGE_STOPS_PCT, START_OFFSET } from "../data/config.js?v=20261124l";
+import { dom, PLAY_SVG, PAUSE_SVG } from "../dom.js?v=20261124l";
+import { state } from "../state.js?v=20261124l";
 
 let beforePlaySnippetHook = null;
 let pendingRawFetch = null; // { roundId, promise }

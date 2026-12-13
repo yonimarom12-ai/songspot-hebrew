@@ -1,7 +1,7 @@
-import { DURATIONS } from "../data/config.js?v=20261124j";
-import { dom } from "../dom.js?v=20261124j";
-import { state } from "../state.js?v=20261124j";
-import { normalizeHebrew } from "../utils/text.js?v=20261124j";
+import { DURATIONS } from "../data/config.js?v=20261124l";
+import { dom } from "../dom.js?v=20261124l";
+import { state } from "../state.js?v=20261124l";
+import { normalizeHebrew } from "../utils/text.js?v=20261124l";
 
 export function evaluateTargetMatch(normTyped, normTarget) {
   if (!normTyped || !normTarget) return { matchedChars: 0, wrongChars: 0, accuracy: 1 };

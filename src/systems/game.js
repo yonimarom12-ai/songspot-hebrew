@@ -1,10 +1,10 @@
-import { ARTIST_BY_NAME } from "../data/artists.js?v=20261124j";
-import { DIFFICULTIES, DIFFICULTY_ORDER, DURATIONS } from "../data/config.js?v=20261124j";
-import { dom } from "../dom.js?v=20261124j";
-import { state } from "../state.js?v=20261124j";
-import { cleanTrackTitle, normalizeHebrew, isFuzzySongMatch, getSongKey } from "../utils/text.js?v=20261124j";
-import { saveUserStats, markSongAsPlayed } from "../services/storage.js?v=20261124j";
-import { syncAccountToCloud } from "../services/cloud.js?v=20261124j";
+import { ARTIST_BY_NAME } from "../data/artists.js?v=20261124l";
+import { DIFFICULTIES, DIFFICULTY_ORDER, DURATIONS } from "../data/config.js?v=20261124l";
+import { dom } from "../dom.js?v=20261124l";
+import { state } from "../state.js?v=20261124l";
+import { cleanTrackTitle, normalizeHebrew, isFuzzySongMatch, getSongKey } from "../utils/text.js?v=20261124l";
+import { saveUserStats, markSongAsPlayed } from "../services/storage.js?v=20261124l";
+import { syncAccountToCloud } from "../services/cloud.js?v=20261124l";
 import {
   doesYearMatchSelectedDecades,
   getArtistCatalog,
@@ -14,7 +14,7 @@ import {
   getCandidatePool,
   warmCatalogCache,
   ensureSeedCatalogLoaded
-} from "../services/itunes.js?v=20261124j";
+} from "../services/itunes.js?v=20261124l";
 import {
   prefetchAudioRaw,
   preloadAudioBufferInBackground,
@@ -23,19 +23,19 @@ import {
   extendActivePlaybackToStage,
   releaseMediaElement,
   playRevealPreview
-} from "./audio.js?v=20261124j";
-import { launchWinConfetti } from "./confetti.js?v=20261124j";
+} from "./audio.js?v=20261124l";
+import { launchWinConfetti } from "./confetti.js?v=20261124l";
 import {
   clearSearchBarFeedback,
   updateHintsPanelVisibility,
   resetHintButtons
-} from "./feedback.js?v=20261124j";
+} from "./feedback.js?v=20261124l";
 import {
   prepareEasySearchMaskForRound,
   closeSuggestionsDropdown,
   updateSubmitButtonVisibility
-} from "./search.js?v=20261124j";
-import { updateStreakDisplay, triggerStreakShieldBreakAnimation } from "./profile.js?v=20261124j";
+} from "./search.js?v=20261124l";
+import { updateStreakDisplay, triggerStreakShieldBreakAnimation } from "./profile.js?v=20261124l";
 import {
   calculateRoundReward,
   getStreakMultiplier,
@@ -43,8 +43,8 @@ import {
   formatPoints,
   updatePointsDisplay,
   launchCrystalRewardAnimation
-} from "./economy.js?v=20261124j";
-import { recordQuestProgress } from "./quests.js?v=20261124j";
+} from "./economy.js?v=20261124l";
+import { recordQuestProgress } from "./quests.js?v=20261124l";
 import {
   isTimedModeActive,
   startTimedRun,
@@ -54,9 +54,9 @@ import {
   handleTimedWin,
   handleTimedWrong,
   recordTimedSong
-} from "./timed.js?v=20261124j";
-import { playWinSfx, playCrystalSfx, playWrongSfx, playSkipSfx } from "./sfx.js?v=20261124j";
-import { showGameToast, vibrateWin, vibrateError } from "../utils/toast.js?v=20261124j";
+} from "./timed.js?v=20261124l";
+import { playWinSfx, playCrystalSfx, playWrongSfx, playSkipSfx } from "./sfx.js?v=20261124l";
+import { showGameToast, vibrateWin, vibrateError } from "../utils/toast.js?v=20261124l";
 
 let loadingDelayTimer = null;
 let loadingTickTimer = null;
@@ -126,6 +126,8 @@ export function setActiveDifficultyUI(level) {
   dom.streamsBadge.textContent = diff.streamsText;
   document.documentElement.style.setProperty("--level-color", diff.color);
   document.documentElement.style.setProperty("--level-glow", diff.glow);
+  // ערכות נושא יכולות לכוונן את צבע הרמה דרך body[data-level]
+  document.body.dataset.level = level;
 }
 
 function syncGameModeVisibility() {
@@ -224,11 +226,14 @@ function shuffleArray(arr) {
 }
 
 function updatePlaylistHudUI() {
+  const screenGame = document.getElementById("screen-game");
   const hud = document.getElementById("playlist-hud-bar");
   const diffBar = document.getElementById("difficulty-bar");
   const filterRow = document.querySelector("#screen-game .filter-summary-row");
   const streakSlot = document.querySelector("#screen-game .streak-top-slot");
   const run = state.activePlaylistRun;
+
+  if (screenGame) screenGame.classList.toggle("is-playlist-mode", Boolean(run));
 
   if (!run) {
     if (hud) hud.style.display = "none";
@@ -254,7 +259,7 @@ function updatePlaylistHudUI() {
     }
     if (scoreEl) {
       const hits = (run.results || []).filter(r => r.won).length;
-      scoreEl.textContent = `✓ ${hits}`;
+      scoreEl.textContent = `נכונים: ${hits}`;
     }
   }
 }

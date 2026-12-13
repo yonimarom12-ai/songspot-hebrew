@@ -1,13 +1,13 @@
-import { ARTISTS_DB, ARTIST_BY_NAME } from "../data/artists.js?v=20261124j";
-import { state } from "../state.js?v=20261124j";
-import { getArtistCatalog, ensureSeedCatalogLoaded } from "../services/itunes.js?v=20261124j";
-import { initAudioContext, stopAudioVisuals, releaseMediaElement } from "./audio.js?v=20261124j";
-import { awardPoints, updatePointsDisplay } from "./economy.js?v=20261124j";
-import { saveUserStats } from "../services/storage.js?v=20261124j";
-import { launchWinConfetti } from "./confetti.js?v=20261124j";
-import { playClickSfx, playWinSfx, playWrongSfx, playCrystalSfx } from "./sfx.js?v=20261124j";
-import { vibrateTap, vibrateWin, vibrateError, animateCountUp } from "../utils/toast.js?v=20261124j";
-import { recordStarterMarathonComplete } from "./quests.js?v=20261124j";
+import { ARTISTS_DB, ARTIST_BY_NAME } from "../data/artists.js?v=20261124l";
+import { state } from "../state.js?v=20261124l";
+import { getArtistCatalog, ensureSeedCatalogLoaded } from "../services/itunes.js?v=20261124l";
+import { initAudioContext, stopAudioVisuals, releaseMediaElement } from "./audio.js?v=20261124l";
+import { awardPoints, updatePointsDisplay } from "./economy.js?v=20261124l";
+import { saveUserStats } from "../services/storage.js?v=20261124l";
+import { launchWinConfetti } from "./confetti.js?v=20261124l";
+import { playClickSfx, playWinSfx, playWrongSfx, playCrystalSfx } from "./sfx.js?v=20261124l";
+import { vibrateTap, vibrateWin, vibrateError, animateCountUp } from "../utils/toast.js?v=20261124l";
+import { recordStarterMarathonComplete } from "./quests.js?v=20261124l";
 
 const TOTAL_QUESTIONS = 10;
 const QUESTION_DURATION_MS = 15000;

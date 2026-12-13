@@ -1,9 +1,9 @@
-import { state } from "../state.js?v=20261124j";
-import { SHOP_AVATARS } from "../data/shop.js?v=20261124j";
-import { safeStorageGet, safeStorageSet, loadAccountsMap } from "../services/storage.js?v=20261124j";
-import { syncAccountToCloud, getAuthHeaders } from "../services/cloud.js?v=20261124j";
-import { playClickSfx, playWinSfx } from "./sfx.js?v=20261124j";
-import { showGameToast } from "../utils/toast.js?v=20261124j";
+import { state } from "../state.js?v=20261124l";
+import { SHOP_AVATARS } from "../data/shop.js?v=20261124l";
+import { safeStorageGet, safeStorageSet, loadAccountsMap } from "../services/storage.js?v=20261124l";
+import { syncAccountToCloud, getAuthHeaders } from "../services/cloud.js?v=20261124l";
+import { playClickSfx, playWinSfx } from "./sfx.js?v=20261124l";
+import { showGameToast } from "../utils/toast.js?v=20261124l";
 
 const PUBLIC_BASE_URL = "https://guessthesonghebrew.pages.dev";
 let activeViewedRelation = "friend";

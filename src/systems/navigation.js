@@ -1,20 +1,20 @@
-import { state } from "../state.js?v=20261124j";
-import { stopAudioVisuals, releaseMediaElement } from "./audio.js?v=20261124j";
-import { updateFilterPillsUI, toggleDrawer, setSettingsScreenHandler, saveUserPreferences } from "./drawer.js?v=20261124j";
-import { toggleProfileModal, toggleShopModal, toggleStreakModal, toggleQuestsModal, updateBottomNavActiveTab } from "./profile.js?v=20261124j";
-import { fetchRandomSong, setActiveDifficultyUI, startTimedGameSession, startDeterministicChallenge, getTodayDateKey, getCurrentWeekKey, stopPlaylistGameSession } from "./game.js?v=20261124j";
-import { renderPlaylistsScreen } from "./playlists.js?v=20261124j";
-import { showGameToast } from "../utils/toast.js?v=20261124j";
-import { stopTimedRun } from "./timed.js?v=20261124j";
-import { startMarathonSession, stopMarathonSession } from "./marathon.js?v=20261124j";
-import { startReverseSession, stopReverseSession } from "./reverse.js?v=20261124j";
-import { startTimelineSession, stopTimelineSession } from "./timeline.js?v=20261124j";
-import { loadFriendsScreen, refreshIncomingFriendsBadge } from "./friends.js?v=20261124j";
-import { fetchGlobalLeaderboard, syncAccountToCloud } from "../services/cloud.js?v=20261124j";
-import { playClickSfx } from "./sfx.js?v=20261124j";
-import { vibrateTap } from "../utils/toast.js?v=20261124j";
-import { isOnboardingOpen } from "./onboarding.js?v=20261124j";
-import { recordStarterModePlayed } from "./quests.js?v=20261124j";
+import { state } from "../state.js?v=20261124l";
+import { stopAudioVisuals, releaseMediaElement } from "./audio.js?v=20261124l";
+import { updateFilterPillsUI, toggleDrawer, setSettingsScreenHandler, saveUserPreferences } from "./drawer.js?v=20261124l";
+import { toggleProfileModal, toggleShopModal, toggleStreakModal, toggleQuestsModal, updateBottomNavActiveTab } from "./profile.js?v=20261124l";
+import { fetchRandomSong, setActiveDifficultyUI, startTimedGameSession, startDeterministicChallenge, getTodayDateKey, getCurrentWeekKey, stopPlaylistGameSession } from "./game.js?v=20261124l";
+import { renderPlaylistsScreen } from "./playlists.js?v=20261124l";
+import { showGameToast } from "../utils/toast.js?v=20261124l";
+import { stopTimedRun } from "./timed.js?v=20261124l";
+import { startMarathonSession, stopMarathonSession } from "./marathon.js?v=20261124l";
+import { startReverseSession, stopReverseSession } from "./reverse.js?v=20261124l";
+import { startTimelineSession, stopTimelineSession } from "./timeline.js?v=20261124l";
+import { loadFriendsScreen, refreshIncomingFriendsBadge } from "./friends.js?v=20261124l";
+import { fetchGlobalLeaderboard, syncAccountToCloud } from "../services/cloud.js?v=20261124l";
+import { playClickSfx } from "./sfx.js?v=20261124l";
+import { vibrateTap } from "../utils/toast.js?v=20261124l";
+import { isOnboardingOpen } from "./onboarding.js?v=20261124l";
+import { recordStarterModePlayed } from "./quests.js?v=20261124l";
 
 const SCREEN_IDS = {
   home: "screen-home",

@@ -1,7 +1,7 @@
-import { dom } from "../dom.js?v=20261124j";
-import { state } from "../state.js?v=20261124j";
-import { normalizeHebrew, normalizeHebrewFuzzy, getSongKey } from "../utils/text.js?v=20261124j";
-import { updateSearchBarProximityFeedback } from "./feedback.js?v=20261124j";
+import { dom } from "../dom.js?v=20261124l";
+import { state } from "../state.js?v=20261124l";
+import { normalizeHebrew, normalizeHebrewFuzzy, getSongKey } from "../utils/text.js?v=20261124l";
+import { updateSearchBarProximityFeedback } from "./feedback.js?v=20261124l";
 
 export function updateSubmitButtonVisibility() {
   const hasTyped = dom.guessInput && !dom.guessInput.disabled && dom.guessInput.value.trim().length > 0;

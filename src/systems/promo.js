@@ -1,10 +1,10 @@
-import { state } from "../state.js?v=20261124j";
-import { saveUserStats } from "../services/storage.js?v=20261124j";
-import { syncAccountToCloud } from "../services/cloud.js?v=20261124j";
-import { awardPoints, updatePointsDisplay, launchCrystalRewardAnimation } from "./economy.js?v=20261124j";
-import { applyEquippedCosmetics } from "./shop.js?v=20261124j";
-import { launchWinConfetti } from "./confetti.js?v=20261124j";
-import { playCrystalSfx, playWinSfx, playWrongSfx } from "./sfx.js?v=20261124j";
+import { state } from "../state.js?v=20261124l";
+import { saveUserStats } from "../services/storage.js?v=20261124l";
+import { syncAccountToCloud } from "../services/cloud.js?v=20261124l";
+import { awardPoints, updatePointsDisplay, launchCrystalRewardAnimation } from "./economy.js?v=20261124l";
+import { applyEquippedCosmetics } from "./shop.js?v=20261124l";
+import { launchWinConfetti } from "./confetti.js?v=20261124l";
+import { playCrystalSfx, playWinSfx, playWrongSfx } from "./sfx.js?v=20261124l";
 
 // טבלת קודים סודיים מוצפנים (SHA-256) כדי שלא יהיה ניתן לקרוא את הקודים ישירות מהקוד
 const PROMO_CATALOG = [

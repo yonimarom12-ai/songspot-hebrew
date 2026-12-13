@@ -1,23 +1,23 @@
-import { dom } from "./dom.js?v=20261124j";
-import { initStorageState } from "./services/storage.js?v=20261124j";
-import { hydratePersistedCatalogs, ensureSeedCatalogLoaded } from "./services/itunes.js?v=20261124j";
-import { playSnippet, setBeforePlaySnippetHook, unlockAudioOnFirstGesture, installMediaSessionGuards } from "./systems/audio.js?v=20261124j";
-import { initHintListeners } from "./systems/feedback.js?v=20261124j";
-import { initSearchListeners } from "./systems/search.js?v=20261124j";
-import { stopGalleryPreview, initGalleryAudioListeners } from "./systems/gallery.js?v=20261124j";
-import { updateStreakDisplay, initProfileListeners, refreshUserStatsFromCloud, recordDailyLoginStreak } from "./systems/profile.js?v=20261124j";
-import { updatePointsDisplay } from "./systems/economy.js?v=20261124j";
-import { initShopListeners, applyEquippedCosmetics } from "./systems/shop.js?v=20261124j";
-import { initAuthListeners } from "./systems/auth.js?v=20261124j";
-import { initDrawerListeners, applyUserPreferencesFromStats } from "./systems/drawer.js?v=20261124j";
-import { initNavigationListeners, showScreen } from "./systems/navigation.js?v=20261124j";
-import { initSfxState } from "./systems/sfx.js?v=20261124j";
-import { updateHomeQuestsDot } from "./systems/quests.js?v=20261124j";
-import { initPromoListeners } from "./systems/promo.js?v=20261124j";
-import { initDailyGiftsListeners, updateHomeGiftsDot, maybeAutoOpenDailyGifts } from "./systems/dailyGifts.js?v=20261124j";
-import { checkSharedProfileDeepLink, initProfileShareButton } from "./systems/friends.js?v=20261124j";
-import { initPlaylistListeners, checkSharedPlaylistDeepLink, openPlaylistSummaryModal } from "./systems/playlists.js?v=20261124j";
-import { startOnboardingTour } from "./systems/onboarding.js?v=20261124j";
+import { dom } from "./dom.js?v=20261124l";
+import { initStorageState } from "./services/storage.js?v=20261124l";
+import { hydratePersistedCatalogs, ensureSeedCatalogLoaded } from "./services/itunes.js?v=20261124l";
+import { playSnippet, setBeforePlaySnippetHook, unlockAudioOnFirstGesture, installMediaSessionGuards } from "./systems/audio.js?v=20261124l";
+import { initHintListeners } from "./systems/feedback.js?v=20261124l";
+import { initSearchListeners } from "./systems/search.js?v=20261124l";
+import { stopGalleryPreview, initGalleryAudioListeners } from "./systems/gallery.js?v=20261124l";
+import { updateStreakDisplay, initProfileListeners, refreshUserStatsFromCloud, recordDailyLoginStreak } from "./systems/profile.js?v=20261124l";
+import { updatePointsDisplay } from "./systems/economy.js?v=20261124l";
+import { initShopListeners, applyEquippedCosmetics } from "./systems/shop.js?v=20261124l";
+import { initAuthListeners } from "./systems/auth.js?v=20261124l";
+import { initDrawerListeners, applyUserPreferencesFromStats } from "./systems/drawer.js?v=20261124l";
+import { initNavigationListeners, showScreen } from "./systems/navigation.js?v=20261124l";
+import { initSfxState } from "./systems/sfx.js?v=20261124l";
+import { updateHomeQuestsDot } from "./systems/quests.js?v=20261124l";
+import { initPromoListeners } from "./systems/promo.js?v=20261124l";
+import { initDailyGiftsListeners, updateHomeGiftsDot, maybeAutoOpenDailyGifts } from "./systems/dailyGifts.js?v=20261124l";
+import { checkSharedProfileDeepLink, initProfileShareButton } from "./systems/friends.js?v=20261124l";
+import { initPlaylistListeners, checkSharedPlaylistDeepLink, openPlaylistSummaryModal } from "./systems/playlists.js?v=20261124l";
+import { startOnboardingTour } from "./systems/onboarding.js?v=20261124l";
 import {
   fetchRandomSong,
   goToNextSong,
@@ -25,7 +25,7 @@ import {
   advanceAttempt,
   initDifficultyListeners,
   setOnPlaylistRunCompleteHook
-} from "./systems/game.js?v=20261124j";
+} from "./systems/game.js?v=20261124l";
 
 function bootApp() {
   // Hydrate persisted user, stats, played track IDs, and cached catalogs safely

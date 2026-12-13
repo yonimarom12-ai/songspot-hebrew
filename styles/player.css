@@ -392,6 +392,62 @@
   animation: playSonicRipple 1.35s cubic-bezier(0.16, 1, 0.3, 1) infinite 0.65s;
 }
 
+/* ===== ערכת נושא צבעונית (Prism/Rainbow) ייחודית למצב פלייליסט ===== */
+@keyframes playlistPrismFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+#screen-game.is-playlist-mode .play-fab {
+  background: linear-gradient(135deg, #38d9ff 0%, #a855f7 32%, #ec4899 64%, #f59e0b 86%, #1ed760 100%);
+  background-size: 240% 240%;
+  animation: playlistPrismFlow 6s ease infinite;
+  box-shadow: 0 10px 32px rgba(236, 72, 153, 0.5), 0 0 22px rgba(56, 217, 255, 0.35);
+}
+
+#screen-game.is-playlist-mode .play-fab::before,
+#screen-game.is-playlist-mode .play-fab::after {
+  border-color: #ec4899;
+}
+
+#screen-game.is-playlist-mode .play-ring-fill {
+  stroke: url(#playlistRingGrad);
+  filter: drop-shadow(0 0 7px rgba(236, 72, 153, 0.65));
+}
+
+#screen-game.is-playlist-mode .play-ring-outer,
+#screen-game.is-playlist-mode .play-ring-track {
+  stroke: url(#playlistRingGrad);
+}
+
+#screen-game.is-playlist-mode .playback-fill {
+  background: linear-gradient(90deg, #38d9ff, #a855f7, #ec4899, #f59e0b, #1ed760);
+  box-shadow: 0 0 14px rgba(236, 72, 153, 0.55);
+}
+
+#screen-game.is-playlist-mode .game-wave-wing span:nth-child(1) { background: #38d9ff; }
+#screen-game.is-playlist-mode .game-wave-wing span:nth-child(2) { background: #a855f7; }
+#screen-game.is-playlist-mode .game-wave-wing span:nth-child(3) { background: #ec4899; }
+#screen-game.is-playlist-mode .game-wave-wing span:nth-child(4) { background: #f59e0b; }
+
+#screen-game.is-playlist-mode .marker-arrow {
+  border-bottom-color: #ec4899;
+}
+
+#screen-game.is-playlist-mode .marker-time,
+#screen-game.is-playlist-mode .side-duration-readout {
+  background: linear-gradient(90deg, #38d9ff, #e879f9, #fbbf24);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+#screen-game.is-playlist-mode .playlist-hud-bar {
+  background: linear-gradient(135deg, rgba(56, 217, 255, 0.16), rgba(168, 85, 247, 0.2), rgba(236, 72, 153, 0.18));
+  border-color: rgba(232, 121, 249, 0.45);
+}
+
 @keyframes playReadyBreath {
   0%,
   100% {

@@ -1,13 +1,13 @@
-import { dom } from "../dom.js?v=20261124j";
-import { state } from "../state.js?v=20261124j";
-import { loadAccountsMap, saveAccountsMap, loadUserStats, normalizeStatsObj, safeStorageSet, safeStorageRemove } from "../services/storage.js?v=20261124j";
-import { cloudAuthRequest, setSessionToken } from "../services/cloud.js?v=20261124j";
-import { stopGalleryPreview } from "./gallery.js?v=20261124j";
-import { updateStreakDisplay, renderProfileStatsModal } from "./profile.js?v=20261124j";
-import { updatePointsDisplay } from "./economy.js?v=20261124j";
-import { applyEquippedCosmetics, clearShopPreview } from "./shop.js?v=20261124j";
-import { applyUserPreferencesFromStats } from "./drawer.js?v=20261124j";
-import { showGameToast } from "../utils/toast.js?v=20261124j";
+import { dom } from "../dom.js?v=20261124l";
+import { state } from "../state.js?v=20261124l";
+import { loadAccountsMap, saveAccountsMap, loadUserStats, normalizeStatsObj, safeStorageSet, safeStorageRemove } from "../services/storage.js?v=20261124l";
+import { cloudAuthRequest, setSessionToken } from "../services/cloud.js?v=20261124l";
+import { stopGalleryPreview } from "./gallery.js?v=20261124l";
+import { updateStreakDisplay, renderProfileStatsModal } from "./profile.js?v=20261124l";
+import { updatePointsDisplay } from "./economy.js?v=20261124l";
+import { applyEquippedCosmetics, clearShopPreview } from "./shop.js?v=20261124l";
+import { applyUserPreferencesFromStats } from "./drawer.js?v=20261124l";
+import { showGameToast } from "../utils/toast.js?v=20261124l";
 
 // מערכת הרשמה, התחברות ושחזור סיסמא במודאל הפרופיל
 const USERNAME_ALLOWED_REGEX = /^[a-zA-Z\u0590-\u05FF0-9_?!]+$/;

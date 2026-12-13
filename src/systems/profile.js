@@ -1,16 +1,16 @@
-import { ARTISTS_DB } from "../data/artists.js?v=20261124j";
-import { FREE_PROFILE_BANNERS, findProfileBanner, SHOP_AVATARS } from "../data/shop.js?v=20261124j";
-import { DIFFICULTIES, DIFFICULTY_ORDER, DURATIONS } from "../data/config.js?v=20261124j";
-import { dom, PLAY_SVG, SPOTIFY_SVG } from "../dom.js?v=20261124j";
-import { state } from "../state.js?v=20261124j";
-import { saveUserStats, normalizeStatsObj } from "../services/storage.js?v=20261124j";
-import { pullAccountFromCloud, syncAccountToCloud } from "../services/cloud.js?v=20261124j";
-import { fetchItunesData } from "../services/itunes.js?v=20261124j";
-import { cleanTrackTitle, normalizeHebrew } from "../utils/text.js?v=20261124j";
-import { stopGalleryPreview, updateGalleryCardsPlayState, toggleGallerySongPreview } from "./gallery.js?v=20261124j";
-import { formatPointsWhole, getPointsBalance, getStreakMultiplier, updatePointsDisplay } from "./economy.js?v=20261124j";
-import { renderShop, clearShopPreview, applyEquippedCosmetics } from "./shop.js?v=20261124j";
-import { renderQuestsAndBadgesModal, renderQuestsModal } from "./quests.js?v=20261124j";
+import { ARTISTS_DB } from "../data/artists.js?v=20261124l";
+import { FREE_PROFILE_BANNERS, findProfileBanner, SHOP_AVATARS } from "../data/shop.js?v=20261124l";
+import { DIFFICULTIES, DIFFICULTY_ORDER, DURATIONS } from "../data/config.js?v=20261124l";
+import { dom, PLAY_SVG, SPOTIFY_SVG } from "../dom.js?v=20261124l";
+import { state } from "../state.js?v=20261124l";
+import { saveUserStats, normalizeStatsObj } from "../services/storage.js?v=20261124l";
+import { pullAccountFromCloud, syncAccountToCloud } from "../services/cloud.js?v=20261124l";
+import { fetchItunesData } from "../services/itunes.js?v=20261124l";
+import { cleanTrackTitle, normalizeHebrew } from "../utils/text.js?v=20261124l";
+import { stopGalleryPreview, updateGalleryCardsPlayState, toggleGallerySongPreview } from "./gallery.js?v=20261124l";
+import { formatPointsWhole, getPointsBalance, getStreakMultiplier, updatePointsDisplay } from "./economy.js?v=20261124l";
+import { renderShop, clearShopPreview, applyEquippedCosmetics } from "./shop.js?v=20261124l";
+import { renderQuestsAndBadgesModal, renderQuestsModal } from "./quests.js?v=20261124l";
 
 function formatLocalDay(d) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;

@@ -1,14 +1,14 @@
-import { GENRE_LABELS, DECADE_LABELS } from "../data/config.js?v=20261124j";
-import { dom } from "../dom.js?v=20261124j";
-import { state } from "../state.js?v=20261124j";
+import { GENRE_LABELS, DECADE_LABELS } from "../data/config.js?v=20261124l";
+import { dom } from "../dom.js?v=20261124l";
+import { state } from "../state.js?v=20261124l";
 import {
   updateSettingsStatusPills,
   updateSearchBarProximityFeedback,
   updateHintsPanelVisibility
-} from "./feedback.js?v=20261124j";
-import { triggerSearchForCurrentInput, closeSuggestionsDropdown } from "./search.js?v=20261124j";
-import { setSfxEnabled, playClickSfx } from "./sfx.js?v=20261124j";
-import { saveUserStats } from "../services/storage.js?v=20261124j";
+} from "./feedback.js?v=20261124l";
+import { triggerSearchForCurrentInput, closeSuggestionsDropdown } from "./search.js?v=20261124l";
+import { setSfxEnabled, playClickSfx } from "./sfx.js?v=20261124l";
+import { saveUserStats } from "../services/storage.js?v=20261124l";
 
 let settingsScreenHandler = null;
 

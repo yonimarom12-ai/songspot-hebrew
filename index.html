@@ -7,7 +7,7 @@
   <title>נחש את השיר — משחק הלהיטים הישראלי</title>
   <meta name="description" content="זהו להיטים ישראליים משבריר שנייה! משחק מהיר, מרתון 10 שאלות, הפוך על הפוך, ציר זמן ודירוג עולמי חי עם חברים.">
   <link rel="canonical" href="https://guessthesonghebrew.pages.dev/">
-  <meta name="theme-color" content="#090616">
+  <meta name="theme-color" content="#121110">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="נחש את השיר">
@@ -22,8 +22,8 @@
   <meta property="og:url" content="https://guessthesonghebrew.pages.dev/">
   <meta property="og:title" content="🎵 נחש את השיר — משחק הלהיטים הישראלי">
   <meta property="og:description" content="זהו להיטים ישראליים משבריר שנייה! שחקו משחק מהיר, מרתון, הפוך על הפוך, ציר זמן והתחרו בדירוג העולמי עם חברים 🔥">
-  <meta property="og:image" content="https://guessthesonghebrew.pages.dev/assets/og-preview.jpg?v=20261124k">
-  <meta property="og:image:secure_url" content="https://guessthesonghebrew.pages.dev/assets/og-preview.jpg?v=20261124k">
+  <meta property="og:image" content="https://guessthesonghebrew.pages.dev/assets/og-preview.jpg?v=20261124l">
+  <meta property="og:image:secure_url" content="https://guessthesonghebrew.pages.dev/assets/og-preview.jpg?v=20261124l">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -32,7 +32,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="🎵 נחש את השיר — משחק הלהיטים הישראלי">
   <meta name="twitter:description" content="זהו להיטים ישראליים משבריר שנייה! משחק מהיר, מרתון, הפוך על הפוך, ציר זמן ודירוג עולמי 🔥">
-  <meta name="twitter:image" content="https://guessthesonghebrew.pages.dev/assets/og-preview.jpg?v=20261124k">
+  <meta name="twitter:image" content="https://guessthesonghebrew.pages.dev/assets/og-preview.jpg?v=20261124l">
 
   <script type="application/ld+json">
   {
@@ -53,19 +53,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="assets/stage-bg.jpg">
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&family=Secular+One&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/tokens.css?v=20261124k">
-  <link rel="stylesheet" href="styles/home.css?v=20261124k">
-  <link rel="stylesheet" href="styles/header.css?v=20261124k">
-  <link rel="stylesheet" href="styles/player.css?v=20261124k">
-  <link rel="stylesheet" href="styles/interaction.css?v=20261124k">
-  <link rel="stylesheet" href="styles/drawer.css?v=20261124k">
-  <link rel="stylesheet" href="styles/profile-modal.css?v=20261124k">
-  <link rel="stylesheet" href="styles/animations.css?v=20261124k">
-  <link rel="stylesheet" href="styles/themes.css?v=20261124k">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&family=Secular+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/tokens.css?v=20261124l">
+  <link rel="stylesheet" href="styles/home.css?v=20261124l">
+  <link rel="stylesheet" href="styles/header.css?v=20261124l">
+  <link rel="stylesheet" href="styles/player.css?v=20261124l">
+  <link rel="stylesheet" href="styles/interaction.css?v=20261124l">
+  <link rel="stylesheet" href="styles/drawer.css?v=20261124l">
+  <link rel="stylesheet" href="styles/profile-modal.css?v=20261124l">
+  <link rel="stylesheet" href="styles/animations.css?v=20261124l">
+  <link rel="stylesheet" href="styles/themes.css?v=20261124l">
+  <link rel="stylesheet" href="styles/radio.css?v=20261213a">
 </head>
 
-<body data-theme="spotify">
+<body data-theme="radio">
   <div class="game-toast-stack" id="game-toast-stack" aria-live="polite"></div>
   <canvas id="confetti-canvas"></canvas>
 
@@ -161,23 +162,25 @@
     <div class="app-shell home-shell">
       <div class="setup-header" style="padding-top: 8px;">
         <h2 class="setup-title">מצבי משחק</h2>
-        <p class="setup-subtitle">בחרו מצב משחק — הוא יחכה לכם במסך הבית</p>
+        <p class="setup-subtitle">המצב שתבחרו יחכה במסך הבית</p>
       </div>
 
       <div class="home-modes-grid">
         <button type="button" class="mode-card theme-purple is-selected" data-open-mode="quickplay">
           <span class="mode-card-svg" aria-hidden="true">
+            <svg class="mode-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
             <img class="mode-card-3d-img" src="assets/icon-quickplay.png" alt="" decoding="async" />
           </span>
           <span class="mode-card-meta">
             <span class="mode-card-title">משחק מהיר</span>
-            <span class="mode-card-sub">המשחק הקלאסי · בחר ז'אנר ועשור</span>
+            <span class="mode-card-sub">המשחק הקלאסי, לפי ז'אנר ועשור</span>
           </span>
-          <span class="mode-card-selected-tag">✓ נבחר</span>
-          <span class="mode-card-arrow">‹</span>
+          <span class="mode-card-selected-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>נבחר</span>
+          <span class="mode-card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></span>
         </button>
         <button type="button" class="mode-card theme-blue" data-open-mode="1v1">
           <span class="mode-card-svg" aria-hidden="true">
+            <svg class="mode-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="m13 19 6-6"/><path d="m16 16 4 4"/><path d="m19 21 2-2"/><path d="M14.5 6.5 18 3h3v3l-3.5 3.5"/><path d="m5 14 4 4"/><path d="m7 17-3 3"/><path d="m3 19 2 2"/></svg>
             <svg viewBox="0 0 64 40" width="44" height="28">
               <defs>
                 <linearGradient id="vsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -197,12 +200,13 @@
             <span class="mode-card-title">1 נגד 1</span>
             <span class="mode-card-sub">אתגרו חבר ראש בראש</span>
           </span>
-          <span class="mode-card-selected-tag">✓ נבחר</span>
-          <span class="mode-card-arrow">‹</span>
+          <span class="mode-card-selected-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>נבחר</span>
+          <span class="mode-card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></span>
         </button>
 
         <button type="button" class="mode-card theme-pink" data-open-mode="marathon">
           <span class="mode-card-svg" aria-hidden="true">
+            <svg class="mode-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6h11"/><path d="M10 12h11"/><path d="M10 18h11"/><path d="M4 6h1v4"/><path d="M4 10h2"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg>
             <img class="mode-card-3d-img" src="assets/icon-marathon.png" alt="" decoding="async" />
           </span>
           <span class="mode-card-meta">
@@ -210,38 +214,41 @@
             <span class="mode-card-sub">10 שאלות · זיהוי שיר, זמר ושנים</span>
           </span>
           <span class="mode-card-lb-btn" role="button" tabindex="0" data-mode-lb="marathon" title="טופ מרתון"><img class="icon-3d-mini" src="assets/ui-final-trophy.png" alt="" /> טופ</span>
-          <span class="mode-card-selected-tag">✓ נבחר</span>
-          <span class="mode-card-arrow">‹</span>
+          <span class="mode-card-selected-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>נבחר</span>
+          <span class="mode-card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></span>
         </button>
 
         <button type="button" class="mode-card theme-reverse" data-open-mode="reverse">
           <span class="mode-card-svg" aria-hidden="true">
+            <svg class="mode-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 19 2 12l9-7z"/><path d="m22 19-9-7 9-7z"/></svg>
             <img class="mode-card-3d-img" src="assets/icon-reverse.png" alt="" decoding="async" />
           </span>
           <span class="mode-card-meta">
             <span class="mode-card-title">הפוך על הפוך</span>
-            <span class="mode-card-sub">זהו להיטים שמתנגנים בהילוך אחורי!</span>
+            <span class="mode-card-sub">להיטים שמתנגנים בהילוך אחורי</span>
           </span>
           <span class="mode-card-lb-btn" role="button" tabindex="0" data-mode-lb="reverse" title="טופ הפוך על הפוך"><img class="icon-3d-mini" src="assets/ui-final-trophy.png" alt="" /> טופ</span>
-          <span class="mode-card-selected-tag">✓ נבחר</span>
-          <span class="mode-card-arrow">‹</span>
+          <span class="mode-card-selected-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>נבחר</span>
+          <span class="mode-card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></span>
         </button>
 
         <button type="button" class="mode-card theme-timeline" data-open-mode="timeline">
           <span class="mode-card-svg" aria-hidden="true">
+            <svg class="mode-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
             <img class="mode-card-3d-img" src="assets/icon-timeline.png" alt="" decoding="async" />
           </span>
           <span class="mode-card-meta">
             <span class="mode-card-title">ציר זמן</span>
-            <span class="mode-card-sub">מקמו שירים לפי סדר שנות היציאה!</span>
+            <span class="mode-card-sub">מסדרים שירים לפי שנת היציאה</span>
           </span>
           <span class="mode-card-lb-btn" role="button" tabindex="0" data-mode-lb="timeline" title="טופ ציר זמן"><img class="icon-3d-mini" src="assets/ui-final-trophy.png" alt="" /> טופ</span>
-          <span class="mode-card-selected-tag">✓ נבחר</span>
-          <span class="mode-card-arrow">‹</span>
+          <span class="mode-card-selected-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>נבחר</span>
+          <span class="mode-card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></span>
         </button>
 
         <button type="button" class="mode-card theme-green" data-open-mode="timed">
           <span class="mode-card-svg" aria-hidden="true">
+            <svg class="mode-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4"/><path d="m12 14 3-3"/><circle cx="12" cy="14" r="8"/></svg>
             <img class="mode-card-3d-img" src="assets/icon-timed.png" alt="" decoding="async" />
           </span>
           <span class="mode-card-meta">
@@ -249,38 +256,41 @@
             <span class="mode-card-sub">60 שניות · נחשו כמה שיותר שירים</span>
           </span>
           <span class="mode-card-lb-btn" role="button" tabindex="0" data-mode-lb="timed" title="טופ 60 שניות"><img class="icon-3d-mini" src="assets/ui-final-trophy.png" alt="" /> טופ</span>
-          <span class="mode-card-selected-tag">✓ נבחר</span>
-          <span class="mode-card-arrow">‹</span>
+          <span class="mode-card-selected-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>נבחר</span>
+          <span class="mode-card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></span>
         </button>
 
         <button type="button" class="mode-card theme-cyan" data-open-mode="daily">
           <span class="mode-card-svg" aria-hidden="true">
+            <svg class="mode-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
             <img class="mode-card-3d-img" src="assets/icon-daily.png" alt="" decoding="async" />
           </span>
           <span class="mode-card-meta">
             <span class="mode-card-title">אתגר יומי</span>
             <span class="mode-card-sub">שיר חדש ומיוחד בכל יום</span>
           </span>
-          <span class="mode-card-completed-tag">✓ הושלם</span>
-          <span class="mode-card-selected-tag">✓ נבחר</span>
-          <span class="mode-card-arrow">‹</span>
+          <span class="mode-card-completed-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>הושלם</span>
+          <span class="mode-card-selected-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>נבחר</span>
+          <span class="mode-card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></span>
         </button>
 
         <button type="button" class="mode-card theme-playlists" data-open-mode="playlists">
           <span class="mode-card-svg" aria-hidden="true">
+            <svg class="mode-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15V6"/><circle cx="18.5" cy="15.5" r="2.5"/><path d="M12 12H3"/><path d="M16 6H3"/><path d="M12 18H3"/></svg>
             <span class="pl-mode-card-icon">🎧</span>
           </span>
           <span class="mode-card-meta">
             <span class="mode-card-title">פלייליסט אישי</span>
-            <span class="mode-card-sub">בנה רשימת שירים משלך ואתגר חברים</span>
+            <span class="mode-card-sub">רשימת שירים משלכם, לאתגר חברים</span>
           </span>
-          <span class="mode-card-selected-tag">✓ נבחר</span>
-          <span class="mode-card-arrow">‹</span>
+          <span class="mode-card-selected-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>נבחר</span>
+          <span class="mode-card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></span>
         </button>
       </div>
 
       <button type="button" class="home-weekly-banner" data-open-mode="weekly">
         <span class="weekly-thumb" aria-hidden="true">
+          <svg class="mode-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.56 3.27a.5.5 0 0 1 .88 0l2.95 5.6a1 1 0 0 0 1.52.3l4.27-3.67a.5.5 0 0 1 .8.52l-2.83 10.25a1 1 0 0 1-.96.73H5.81a1 1 0 0 1-.96-.73L2.02 6.02a.5.5 0 0 1 .8-.52l4.27 3.67a1 1 0 0 0 1.52-.3z"/><path d="M5 21h14"/></svg>
           <svg viewBox="0 0 48 48" width="30" height="30">
             <defs>
               <linearGradient id="weeklyCrown" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -295,11 +305,11 @@
         </span>
         <span class="weekly-meta">
           <span class="weekly-title">השיר השבועי</span>
-          <span class="weekly-sub">תוכלו לגלות אותו עכשיו!</span>
+          <span class="weekly-sub">שיר אחד חדש בכל שבוע</span>
         </span>
-        <span class="mode-card-completed-tag">✓ הושלם</span>
-        <span class="mode-card-selected-tag">✓ נבחר</span>
-        <span style="font-size: 18px; opacity: 0.75;">‹</span>
+        <span class="mode-card-completed-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>הושלם</span>
+        <span class="mode-card-selected-tag"><svg class="tag-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>נבחר</span>
+        <span class="mode-card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></span>
       </button>
     </div>
   </section>
@@ -525,7 +535,7 @@
     <!-- שכבת ספירה לאחור גדולה 3 · 2 · 1 · צא! -->
     <div class="marathon-countdown-overlay" id="marathon-countdown-overlay" aria-live="assertive">
       <div class="marathon-countdown-num" id="marathon-countdown-num">3</div>
-      <div class="marathon-countdown-sub" id="marathon-countdown-sub">התכוננו — 10 שאלות!</div>
+      <div class="marathon-countdown-sub" id="marathon-countdown-sub">10 שאלות</div>
     </div>
 
     <div class="app-shell marathon-shell">
@@ -821,7 +831,7 @@
         </div>
 
         <div class="timed-hud-bar" id="timed-hud-bar" aria-live="polite">
-          <div class="timed-hud-pill clock">⏱️ <strong id="timed-clock-val">60s</strong></div>
+          <div class="timed-hud-pill clock"><svg class="hud-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4"/><path d="m12 14 3-3"/><circle cx="12" cy="14" r="8"/></svg> <strong id="timed-clock-val">60s</strong></div>
           <div class="timed-hud-pill score"><img class="icon-3d-mini" src="assets/ui-final-notes.png" alt="" /> <strong id="timed-score-val">0</strong> שירים</div>
           <div class="timed-hud-pill best"><img class="icon-3d-mini" src="assets/ui-final-trophy.png" alt="" /> שיא: <strong id="timed-best-val">0</strong></div>
           <button type="button" class="timed-pu-btn" id="timed-pu-time" disabled>⏸️ +5ש' (0)</button>
@@ -829,9 +839,9 @@
         </div>
 
         <div class="playlist-hud-bar" id="playlist-hud-bar" style="display: none;" aria-live="polite">
-          <span class="pl-hud-title">🎧 <strong id="pl-hud-title">פלייליסט</strong></span>
+          <span class="pl-hud-title"><svg class="hud-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15V6"/><circle cx="18.5" cy="15.5" r="2.5"/><path d="M12 12H3"/><path d="M16 6H3"/><path d="M12 18H3"/></svg> <strong id="pl-hud-title">פלייליסט</strong></span>
           <span class="pl-hud-pill" id="pl-hud-progress">שיר 1 / 10</span>
-          <span class="pl-hud-pill is-score" id="pl-hud-score">✓ 0</span>
+          <span class="pl-hud-pill is-score" id="pl-hud-score">נכונים: 0</span>
         </div>
 
         <!-- אש הרצף (צבע קלאסי + מגן כחול עם ספירה ואנימציית שבירה) -->
@@ -923,6 +933,14 @@
             </div>
             <div class="play-fab-wrap" id="play-fab-wrap">
               <svg class="play-progress-ring" viewBox="0 0 112 112" aria-hidden="true">
+                <defs>
+                  <linearGradient id="playlistRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#38d9ff" />
+                    <stop offset="35%" stop-color="#a855f7" />
+                    <stop offset="70%" stop-color="#ec4899" />
+                    <stop offset="100%" stop-color="#f59e0b" />
+                  </linearGradient>
+                </defs>
                 <circle class="play-ring-outer" cx="56" cy="56" r="53.5" />
                 <circle class="play-ring-track" cx="56" cy="56" r="49" />
                 <circle class="play-ring-fill" id="play-ring-fill" cx="56" cy="56" r="49" />
@@ -937,7 +955,7 @@
           </div>
 
           <div class="hints-panel" id="hints-panel">
-            <div class="hints-header">💡 רמזים ל-15ש' (שימוש מבטל קריסטלים לשלב; בבלתי אפשרי חצי כמות):</div>
+            <div class="hints-header"><svg class="hud-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>רמזים ל-15ש' (שימוש מבטל קריסטלים לשלב; בבלתי אפשרי חצי כמות):</div>
             <div class="hints-btns-row">
               <button type="button" class="hint-chip-btn" id="hint-artist-btn">🎤 חשוף זמר/ת</button>
               <button type="button" class="hint-chip-btn" id="hint-year-btn">📅 שנת יציאה</button>
@@ -1820,7 +1838,7 @@
 
   <audio id="game-audio" preload="auto" playsinline webkit-playsinline style="display: none;"></audio>
   <audio id="gallery-audio" preload="auto" playsinline webkit-playsinline style="display: none;"></audio>
-  <script type="module" src="src/main.js?v=20261124k"></script>
+  <script type="module" src="src/main.js?v=20261124l"></script>
 </body>
 
 </html>
