@@ -120,50 +120,17 @@ function applyAvatarToEl(el, avatar) {
   }
 }
 
-// ערכת "אולפן לילה" משתמשת באייקוני קו במקום אייקוני התלת-ממד.
-// כל תמונה שמצביעה על ui-final-<name>.png מוחלפת, גם כזו שנוצרת בהמשך מתוך JS.
-const ICON_FILE_RE = /assets\/ui-(final|line)-([a-z]+)\.(png|svg)$/;
-let iconObserver = null;
-
-function iconSrcFor(name, useLine) {
-  return useLine ? `assets/ui-line-${name}.svg` : `assets/ui-final-${name}.png`;
-}
-
-function swapIconImg(img, useLine) {
-  const name = img.dataset.uiIcon || (img.getAttribute("src") || "").match(ICON_FILE_RE)?.[2];
-  if (!name) return;
-  const next = iconSrcFor(name, useLine);
-  if (img.getAttribute("src") !== next) img.setAttribute("src", next);
-}
-
-function syncThemeUiIcons(themeId) {
-  const useLine = themeId === "radio";
-  document.querySelectorAll("img[data-ui-icon], img[src*='assets/ui-final-'], img[src*='assets/ui-line-']")
-    .forEach(img => swapIconImg(img, useLine));
-
-  if (useLine && !iconObserver) {
-    iconObserver = new MutationObserver(records => {
-      for (const r of records) {
-        r.addedNodes.forEach(node => {
-          if (node.nodeType !== 1) return;
-          if (node.tagName === "IMG") swapIconImg(node, true);
-          node.querySelectorAll?.("img[src*='assets/ui-final-']").forEach(img => swapIconImg(img, true));
-        });
-      }
-    });
-    iconObserver.observe(document.body, { childList: true, subtree: true });
-  } else if (!useLine && iconObserver) {
-    iconObserver.disconnect();
-    iconObserver = null;
-  }
+function syncThemeUiIcons() {
+  document.querySelectorAll("img[data-ui-icon]").forEach(img => {
+    const name = img.dataset.uiIcon;
+    if (name) img.src = `assets/ui-final-${name}.png`;
+  });
 }
 
 function applyCosmeticsVisuals(bg, avatar, theme) {
   const activeTheme = theme || findTheme(getEquipped("theme"));
-  if (activeTheme.id === "default") {
-    // ברירת המחדל: אולפן לילה
-    document.body.dataset.theme = "radio";
-  } else if (activeTheme.id === "spotify") {
+  if (activeTheme.id === "default" || activeTheme.id === "spotify") {
+    // ברירת המחדל היא ערכת הנושא הירוקה העדינה בסגנון ספוטיפיי
     document.body.dataset.theme = "spotify";
   } else if (activeTheme.id === "concert_purple") {
     // במת ההופעות הסגולה-ניאון משתמשת בצבעי הבסיס המקוריים
@@ -171,7 +138,7 @@ function applyCosmeticsVisuals(bg, avatar, theme) {
   } else {
     document.body.dataset.theme = activeTheme.id;
   }
-  syncThemeUiIcons(document.body.dataset.theme);
+  syncThemeUiIcons(activeTheme.id);
 
   const isCustomBg = bg.id !== "default";
   document.body.classList.toggle("has-custom-bg", isCustomBg);

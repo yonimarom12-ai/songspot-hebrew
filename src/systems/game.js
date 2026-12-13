@@ -126,8 +126,6 @@ export function setActiveDifficultyUI(level) {
   dom.streamsBadge.textContent = diff.streamsText;
   document.documentElement.style.setProperty("--level-color", diff.color);
   document.documentElement.style.setProperty("--level-glow", diff.glow);
-  // ערכות נושא יכולות לכוונן את צבע הרמה דרך body[data-level]
-  document.body.dataset.level = level;
 }
 
 function syncGameModeVisibility() {
@@ -259,7 +257,7 @@ function updatePlaylistHudUI() {
     }
     if (scoreEl) {
       const hits = (run.results || []).filter(r => r.won).length;
-      scoreEl.textContent = `נכונים: ${hits}`;
+      scoreEl.textContent = `✓ ${hits}`;
     }
   }
 }
